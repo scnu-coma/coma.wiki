@@ -6,6 +6,8 @@
 프로젝트 팀장 : 컴퓨터공학과 고재우 ([jumokcom](https://github.com/jumokcom))\
 관리자 : 컴퓨터공학과 김지원 ([phthalos](https://github.com/phthalos))
 
+[깃허브 위키 사용방법](https://docs.github.com/ko/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
+
 ## 프로젝트의 목적
 
 코마 웹사이트는 동아리 관련 정보 공유, 부원 및 공지사항 관리, 코마 동아리 홍보를 위해 개설되었습니다.\
@@ -15,7 +17,7 @@
 
 ### 기획자
 - 특별한 기초지식이 없어도 괜찮습니다. 비전공자도 환영합니다!
-- 자료조사와 문서 정리를 할 수 있는 분이 좋습니다.
+- 자료조사와 문서 작성을 할 수 있는 분이 좋습니다.
 
 ### 디자이너
 - 타이포그래피 및 UX/UI 디자인에 대한 이해
